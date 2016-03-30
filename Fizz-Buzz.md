@@ -25,5 +25,3 @@
 `  Input: 13 Output: fizz`<br>
   `Input: 51 Output: buzz `<br>
   `Input: 53 Output: fizzbuzz`<br>
-
-[Source](http://csharpcode.de/?q=FizzBuzz)
