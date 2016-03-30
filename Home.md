@@ -1,5 +1,6 @@
 
 
 # Kata Catalogue
-***
-[Fizz Buzz](Fizz Buzz)
+
+
+* [Fizz Buzz](Fizz Buzz)
