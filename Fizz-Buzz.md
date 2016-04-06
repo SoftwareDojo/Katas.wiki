@@ -2,9 +2,9 @@
 
 ## Description:
 
-* replace any natural number divisible by three with "fizz" 
-* replace any natural number divisible by five with "buzz"
-* replace any natural number divisible by three and five with "fizzbuzz"
+* return "fizz" for multiples of 3
+* return "buzz" for multiples of 5
+* return "fizzbuzz" for multiples of 3 and 5
 
 ## Sample:
 `Input: 1 Output: 1`<br>
@@ -21,7 +21,7 @@
 
 ## Extentions:
 
-* replace the number with "fizz", "buzz" or "fizzbuzz, even if the number contains three, five or both.<br>
+* Also return "fizz", "buzz" or "fizzbuzz" if a number contains the digit 3, 5 or both.<br>
 `  Input: 13 Output: fizz`<br>
   `Input: 51 Output: buzz `<br>
   `Input: 53 Output: fizzbuzz`<br>
