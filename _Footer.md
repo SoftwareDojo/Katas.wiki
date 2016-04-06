@@ -1,1 +1,1 @@
-[Source@CSharpCode.de](http://csharpcode.de/)
+[http://www.CSharpCode.de](http://www.csharpcode.de/)
