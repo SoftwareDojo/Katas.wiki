@@ -4,3 +4,4 @@
 
 ## Easy
 * [Fizz Buzz](Fizz Buzz)
+* [OddEven] (OddEven) 
