@@ -1,4 +1,4 @@
-# OddEven
+# ABC Problem
 
 Write a function that takes a string and can determine whether you can spell the word with the given collection of blocks
 
