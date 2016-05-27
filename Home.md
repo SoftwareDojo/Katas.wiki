@@ -3,5 +3,7 @@
 # Kata Descriptions
 
 ## Easy
-* [FizzBuzz](FizzBuzz)
+* [FizzBuzz] (FizzBuzz)
 * [OddEven] (OddEven) 
+* [String Calculator] (StringCalculator)
+* [ABC Problem] (ABCProblem)
