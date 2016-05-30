@@ -7,3 +7,4 @@
 * [OddEven] (OddEven) 
 * [String Calculator] (StringCalculator)
 * [ABC Problem] (ABCProblem)
+* [Yatzy] (Yatzy)
