@@ -8,3 +8,4 @@
 * [String Calculator] (StringCalculator)
 * [ABC Problem] (ABCProblem)
 * [Yatzy] (Yatzy)
+* [MineField] (MineField)
