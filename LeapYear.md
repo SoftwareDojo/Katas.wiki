@@ -3,7 +3,7 @@
 ## Description:
 
 Write a function that returns true or false depending on
-whether its input integer is a leap year or not.<br><br>
+whether its input integer is a leap year or not.<br>
 
 A leap year is defined as one that is divisible by 4,
 but is not otherwise divisible by 100 unless it is
